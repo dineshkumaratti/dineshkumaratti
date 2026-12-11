@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Atti Dinesh Kumar, Associate Lead Research Engineer">
+  <img src="banner.svg" width="100%" alt="Dinesh Kumar Atti, Associate Lead Research Engineer">
 </p>
 
 <p align="center">

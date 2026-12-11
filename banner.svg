@@ -35,7 +35,7 @@
   </g>
   <circle cx="1100" cy="150" r="10" fill="#0B1120" stroke="url(#accent)" stroke-width="3"/>
   <text x="64" y="112" class="t" font-size="20" fill="#38BDF8" letter-spacing="3">HI, I'M</text>
-  <text x="62" y="170" class="t" font-size="54" font-weight="700" fill="#F1F5F9">Atti Dinesh Kumar</text>
+  <text x="62" y="170" class="t" font-size="54" font-weight="700" fill="#F1F5F9">Dinesh Kumar Atti</text>
   <rect x="64" y="190" width="120" height="4" rx="2" fill="url(#accent)"/>
   <text x="64" y="232" class="t" font-size="22" fill="#CBD5E1">Associate Lead Research Engineer at Havells India · Flutter · IoT · Smart cameras</text>
 </svg>
