@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dineshkumaratti.github.io/dinesh_portfolio_flutter/"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=flutter&logoColor=38BDF8" alt="Portfolio"></a>
+  <a href="https://dineshkumaratti.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=flutter&logoColor=38BDF8" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/dinesh-kumar-atti"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://medium.com/@dineshkumar.atti1"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://pub.dev/packages/flutter_toast_message_bar"><img src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="pub.dev"></a>
@@ -29,12 +29,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/dineshkumaratti/dinesh_portfolio_flutter">
-        <img src="https://raw.githubusercontent.com/dineshkumaratti/dinesh_portfolio_flutter/main/doc/desktop.png" alt="Portfolio screenshot">
+      <a href="https://github.com/dineshkumaratti/dineshkumaratti.github.io">
+        <img src="https://raw.githubusercontent.com/dineshkumaratti/dineshkumaratti.github.io/main/doc/desktop.png" alt="Portfolio screenshot">
       </a>
-      <h4><a href="https://github.com/dineshkumaratti/dinesh_portfolio_flutter">dinesh_portfolio_flutter</a></h4>
+      <h4><a href="https://github.com/dineshkumaratti/dineshkumaratti.github.io">dineshkumaratti.github.io</a></h4>
       Responsive portfolio in Flutter Web, deployed to GitHub Pages by GitHub Actions on every push.
-      <br><a href="https://dineshkumaratti.github.io/dinesh_portfolio_flutter/">Live site →</a>
+      <br><a href="https://dineshkumaratti.github.io/">Live site →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/dineshkumaratti/toast_message_bar">
