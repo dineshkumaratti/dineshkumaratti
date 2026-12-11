@@ -11,8 +11,9 @@
 
 ### About me
 
+- 💼 **Associate Lead Research Engineer at Havells India**, previously ITC Infotech, Techwave and Blueliner
 - 📱 Flutter engineer with **6+ years** shipping production apps for Android and iOS
-- 📷 Lead **Wi-Fi and IP camera** apps (live view, playback, two-way talk, PTZ) and **smart appliance** controls
+- 📷 Lead the **Suraksha Wi-Fi and IP camera** apps (live view, playback, two-way talk, PTZ) and **smart appliance** controls
 - 🔌 Comfortable deep in native code: SDK integration through platform channels in Kotlin and Swift
 - 🚀 Own CI/CD for flavored builds and store releases
 - 🤖 Build with an **AI-driven workflow** every day: Claude Code, GitHub Copilot, ChatGPT, Gemini, OpenCode and local LLMs in LM Studio
@@ -50,10 +51,10 @@
 
 | | Project | Highlights |
 |---|---|---|
-| 📷 | **IP Camera & NVR app** | Live streaming, playback, recording download, two-way talk, PTZ, QR onboarding via deep links |
-| 📡 | **Wi-Fi camera plugin** | Reusable Flutter plugin over a native SDK: setup, live view and controls, shared across apps |
-| ❄️ | **Smart refrigerator** | Operating modes, temperature and fan-speed control from the app |
-| 🏠 | **Smart home & commerce app** | Multi-brand device onboarding over mDNS (85% faster discovery), loyalty, service plans, ratings |
-| 🛠️ | **Asset monitoring** | Real-time alarms and device health for field staff on phones and tablets |
+| 📷 | **Suraksha IP Camera & NVR app** · Havells | Live streaming, playback, recording download, two-way talk, PTZ, QR onboarding via deep links |
+| 📡 | **Suraksha Wi-Fi camera plugin** · Havells | Reusable Flutter plugin over a native SDK: setup, live view and controls, shared across apps |
+| ❄️ | **Smart refrigerator** · Havells | Operating modes, temperature and fan-speed control from the app |
+| 🏠 | **Havells One** · via ITC Infotech | Smart home and shopping for Havells, Lloyd, Crabtree and Standard: device onboarding over mDNS (85% faster discovery), loyalty, AMC plans, ratings |
+| 🛠️ | **Integra asset monitoring** · Techwave | Real-time alarms and device health for field staff on phones and tablets |
 
 <p align="center"><sub>Work projects are closed source, so they are described here rather than linked.</sub></p>
